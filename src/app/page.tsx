@@ -154,6 +154,38 @@ export default function Home() {
       </a>
     </div>
 
+    {/* Heartbeat Signal Conditioning */}
+    <div className="p-6 border border-gray-700 rounded-lg shadow bg-gray-900">
+      <h3 className="text-xl font-semibold text-blue-400">
+        ❤️ Heartbeat Signal Conditioning – IR Sensor + Analog Front-End
+      </h3>
+
+      <p className="text-gray-300 mt-2">
+        Reflective IR heartbeat sensing using a <strong>CNY70</strong> sensor with
+        <strong> band-pass filtering (~0.7–7 Hz)</strong> and <strong>TL082 amplification (~100×)</strong>.
+        Full documentation includes the report and extracted figures.
+      </p>
+
+      <div className="mt-2 flex flex-wrap gap-4">
+        <a
+          href="https://github.com/Svadilfvari/heartbeat-signal-conditioning"
+          className="inline-block text-blue-400 hover:underline"
+          target="_blank"
+          rel="noreferrer"
+        >
+          🔗 View on GitHub
+        </a>
+
+        <a
+          href="https://github.com/Svadilfvari/heartbeat-signal-conditioning/blob/main/docs/Heartbeat_Measuring_Electronic_Circuit.pdf"
+          className="inline-block text-blue-400 hover:underline"
+          target="_blank"
+          rel="noreferrer"
+        >
+          📄 PDF Report
+        </a>
+      </div>
+    </div>
 
 
   </div>
